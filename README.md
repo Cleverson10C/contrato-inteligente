@@ -1,0 +1,95 @@
+# Contratos Automatizados
+
+## Objetivo do projeto
+
+Este projeto foi criado como exemplo de automação de documentos com Python. A ideia é combinar uma planilha Excel, um modelo do Word e um script em Python para gerar contratos personalizados de forma rápida.
+
+O fluxo do projeto permite:
+
+- ler dados de uma planilha Excel;
+- usar um modelo Word como base;
+- substituir campos específicos no documento;
+- gerar arquivos `.docx` personalizados para cada contrato.
+
+## O que o projeto faz
+
+O processo é simples:
+
+1. O script [tabela.py](tabela.py) cria uma planilha de exemplo com os dados de contratados e contratante.
+2. O arquivo [Contrato.docx](Contrato.docx) funciona como modelo do contrato.
+3. O script [contrato_automatico.py](contrato_automatico.py) lê os dados do Excel, preenche os campos do modelo e gera um novo contrato para cada registro.
+
+## Estrutura do projeto
+
+- [contrato_automatico.py](contrato_automatico.py): gera os contratos automaticamente a partir do modelo Word e dos dados do Excel.
+- [tabela.py](tabela.py): cria a planilha de exemplo e salva o arquivo [Informações.xlsx](Informações.xlsx).
+- [Contrato.docx](Contrato.docx): modelo base do contrato.
+- [Informações.xlsx](Informações.xlsx): arquivo com os dados usados para a geração dos contratos.
+- [requirements.txt](requirements.txt): lista das dependências do projeto.
+
+## Requisitos
+
+Antes de executar o projeto, certifique-se de ter instalado:
+
+- Python 3.9 ou superior
+- pip
+
+## Instalação
+
+No diretório do projeto, execute:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Como usar
+
+### 1. Gerar a tabela de exemplo
+
+```bash
+python tabela.py
+```
+
+Esse comando cria o arquivo [Informações.xlsx](Informações.xlsx) com as abas `contratados` e `contratante`.
+
+### 2. Gerar os contratos
+
+```bash
+python contrato_automatico.py
+```
+
+Esse comando lê os dados do Excel e gera arquivos `.docx` personalizados com o nome de cada contratado.
+
+## Campos substituídos no modelo
+
+O script procura por códigos no documento Word e os substitui pelos valores correspondentes, por exemplo:
+
+- `TTTT`: nome do contratado
+- `UUUU`: documento do contratado
+- `VVVV`: assinatura do contratado
+- `XXXX`: nome do contratante
+- `YYYY`: documento do contratante
+- `ZZZZ`: assinatura do contratante
+- `DD`, `MM` e `AAAA`: data atual
+
+## Dependências principais
+
+As bibliotecas utilizadas são:
+
+- `pandas` para leitura e manipulação dos dados do Excel;
+- `openpyxl` para criação e leitura de arquivos `.xlsx`;
+- `python-docx` para edição de documentos Word.
+
+## Observações
+
+- O projeto foi desenvolvido como exemplo didático e pode ser expandido para cenários reais.
+- Os nomes, documentos e demais dados dos contratados e do contratante utilizados neste exemplo são fictícios.
+- Os arquivos [Contrato.docx](Contrato.docx) e [Informações.xlsx](Informações.xlsx) devem estar na mesma pasta do script para que a execução funcione corretamente.
+- O nome das abas da planilha e os códigos usados no modelo Word devem seguir o padrão esperado pelo script.
+
+## Próximos passos possíveis
+
+- adicionar uma interface gráfica;
+- permitir o uso de outros modelos Word;
+- incluir validações de dados mais robustas;
+- criar uma versão com banco de dados em vez de Excel.
