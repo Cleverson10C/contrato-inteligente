@@ -1,6 +1,15 @@
-# Contratos Automatizados
+# 📄 Geração Automatizada de Contratos
 
-## Objetivo do projeto
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![openpyxl](https://img.shields.io/badge/openpyxl-527866?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![python-docx](https://img.shields.io/badge/python--docx-21518C?style=for-the-badge)
+
+## 📋 Sobre o projeto
+
+Automação em Python que combina dados de uma planilha Excel com um modelo do Word para gerar contratos personalizados.
+
+## 🎯 Objetivo do projeto
 
 Este projeto foi criado como exemplo de automação de documentos com Python. A ideia é combinar uma planilha Excel, um modelo do Word e um script em Python para gerar contratos personalizados de forma rápida.
 
@@ -11,7 +20,7 @@ O fluxo do projeto permite:
 - substituir campos específicos no documento;
 - gerar arquivos `.docx` personalizados para cada contrato.
 
-## O que o projeto faz
+## ✨ Funcionalidades
 
 O processo é simples:
 
@@ -19,7 +28,7 @@ O processo é simples:
 2. O arquivo [Contrato.docx](Contrato.docx) funciona como modelo do contrato.
 3. O script [contrato_automatico.py](contrato_automatico.py) lê os dados do Excel, preenche os campos do modelo e gera um novo contrato para cada registro.
 
-## Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
 - [contrato_automatico.py](contrato_automatico.py): gera os contratos automaticamente a partir do modelo Word e dos dados do Excel.
 - [tabela.py](tabela.py): cria a planilha de exemplo e salva o arquivo [Informações.xlsx](Informações.xlsx).
@@ -27,14 +36,14 @@ O processo é simples:
 - [Informações.xlsx](Informações.xlsx): arquivo com os dados usados para a geração dos contratos.
 - [requirements.txt](requirements.txt): lista das dependências do projeto.
 
-## Requisitos
+## 📦 Requisitos
 
 Antes de executar o projeto, certifique-se de ter instalado:
 
 - Python 3.9 ou superior
 - pip
 
-## Instalação
+## ⚙️ Instalação
 
 No diretório do projeto, execute:
 
@@ -42,7 +51,7 @@ No diretório do projeto, execute:
 pip install -r requirements.txt
 ```
 
-## Como usar
+## 🚀 Como executar
 
 ### 1. Gerar a tabela de exemplo
 
@@ -80,16 +89,24 @@ As bibliotecas utilizadas são:
 - `openpyxl` para criação e leitura de arquivos `.xlsx`;
 - `python-docx` para edição de documentos Word.
 
-## Observações
+## 📌 Observações
 
 - O projeto foi desenvolvido como exemplo didático e pode ser expandido para cenários reais.
 - Os nomes, documentos e demais dados dos contratados e do contratante utilizados neste exemplo são fictícios.
 - Os arquivos [Contrato.docx](Contrato.docx) e [Informações.xlsx](Informações.xlsx) devem estar na mesma pasta do script para que a execução funcione corretamente.
 - O nome das abas da planilha e os códigos usados no modelo Word devem seguir o padrão esperado pelo script.
 
-## Próximos passos possíveis
+## 🔮 Próximos passos possíveis
 
 - adicionar uma interface gráfica;
 - permitir o uso de outros modelos Word;
 - incluir validações de dados mais robustas;
 - criar uma versão com banco de dados em vez de Excel.
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
