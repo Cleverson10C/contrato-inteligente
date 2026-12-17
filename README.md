@@ -39,11 +39,15 @@ O processo é simples:
 
 ## 🗂️ Estrutura do projeto
 
-- [contrato_automatico.py](contrato_automatico.py): gera os contratos automaticamente a partir do modelo Word e dos dados do Excel.
-- [tabela.py](tabela.py): cria a planilha de exemplo e salva o arquivo [Informações.xlsx](Informações.xlsx).
-- [Contrato.docx](Contrato.docx): modelo base do contrato.
-- [Informações.xlsx](Informações.xlsx): arquivo com os dados usados para a geração dos contratos.
-- [requirements.txt](requirements.txt): lista das dependências do projeto.
+```text
+contrato-inteligente/
+├── contrato_automatico.py  # Lê o Excel, substitui campos e gera um contrato por contratado
+├── tabela.py               # Cria a planilha de exemplo
+├── Contrato.docx           # Modelo do contrato em Word
+├── Informações.xlsx        # Dados de contratante e contratados
+├── requirements.txt        # Dependências de leitura do Excel e edição do Word
+└── README.md               # Documentação do projeto
+```
 
 ## 📦 Requisitos
 
