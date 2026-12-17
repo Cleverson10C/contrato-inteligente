@@ -7,7 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-Automação em Python que combina dados de uma planilha Excel com um modelo do Word para gerar contratos personalizados.
+A **Geração Automatizada de Contratos** transforma dados de uma planilha em documentos Word individuais. Ela reduz a digitação repetida quando vários contratos seguem o mesmo modelo.
+
+### Como funciona na prática
+
+1. Preencha as abas de contratante e contratados ou gere a planilha de exemplo incluída no repositório.
+2. O script abre o modelo `Contrato.docx`, substitui os marcadores pelos dados correspondentes e salva um arquivo para cada contratado.
+
+### Como o projeto é construído
+
+O pandas e o openpyxl trabalham com a planilha Excel. O `python-docx` edita o modelo e grava os documentos personalizados.
 
 ## 🎯 Objetivo do projeto
 
